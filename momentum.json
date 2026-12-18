@@ -1,36 +1,36 @@
 {
-  "generated_at_utc": "2026-12-17T23:49:29.588614+00:00",
+  "generated_at_utc": "2026-12-18T04:43:20.178693+00:00",
   "lookback_days": 60,
-  "start_date": "2026-10-18",
-  "end_date": "2026-12-17",
+  "start_date": "2026-10-19",
+  "end_date": "2026-12-18",
   "assets": [
     {
       "symbol": "BTC-USD",
-      "start_price": 82141.4609375,
-      "end_price": 44683.58984375,
-      "momentum": -0.456017,
-      "momentum_pct": "-45.60%"
+      "start_price": 81500.8046875,
+      "end_price": 44641.671875,
+      "momentum": -0.452255,
+      "momentum_pct": "-45.23%"
     },
     {
       "symbol": "ETH-USD",
-      "start_price": 2440.47998046875,
-      "end_price": 1434.52001953125,
-      "momentum": -0.412198,
-      "momentum_pct": "-41.22%"
+      "start_price": 2419.767333984375,
+      "end_price": 1426.0999755859375,
+      "momentum": -0.410646,
+      "momentum_pct": "-41.06%"
     },
     {
       "symbol": "SOL-USD",
-      "start_price": 105.33058166503906,
-      "end_price": 55.959999084472656,
-      "momentum": -0.46872,
-      "momentum_pct": "-46.87%"
+      "start_price": 104.29664611816406,
+      "end_price": 55.540000915527344,
+      "momentum": -0.46748,
+      "momentum_pct": "-46.75%"
     },
     {
       "symbol": "AAPL",
-      "start_price": 341.7403259277344,
+      "start_price": 343.19921875,
       "end_price": 328.7300109863281,
-      "momentum": -0.038071,
-      "momentum_pct": "-3.81%"
+      "momentum": -0.04216,
+      "momentum_pct": "-4.22%"
     }
   ]
 }
